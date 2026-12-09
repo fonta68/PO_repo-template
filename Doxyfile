@@ -1,0 +1,27 @@
+# Doxyfile minimo (lezione «Documentazione del software»).
+# Le opzioni che non compaiono qui hanno il valore predefinito.
+# Per vederle tutte, con la loro spiegazione: doxygen -g Doxyfile.completo
+
+# Sostituite con il nome e una breve descrizione dell'applicazione
+PROJECT_NAME         = "nome-applicazione"
+PROJECT_BRIEF        = "Progetto d'esame di Programmazione ad oggetti"
+
+OUTPUT_DIRECTORY     = doc
+INPUT                = src
+FILE_PATTERNS        = *.h *.cpp
+RECURSIVE            = YES
+GENERATE_LATEX       = NO
+
+# Avvisi: con EXTRACT_ALL = NO Doxygen segnala ciò che non è documentato.
+# La consegna richiede che doxygen termini senza avvisi.
+EXTRACT_ALL          = NO
+WARN_IF_UNDOCUMENTED = YES
+WARN_IF_DOC_ERROR    = YES
+WARN_NO_PARAMDOC     = YES
+
+# Per far fallire "make doc" quando c'è un avviso, togliete il # qui sotto:
+# WARN_AS_ERROR      = FAIL_ON_WARNINGS
+
+# Lingua delle pagine generate: resta l'inglese, il valore predefinito.
+# OUTPUT_LANGUAGE = Italian funziona, ma la traduzione italiana di Doxygen
+# è ferma alla versione 1.8.15 e ogni esecuzione stampa un avviso.

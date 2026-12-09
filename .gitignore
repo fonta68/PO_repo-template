@@ -1,0 +1,38 @@
+# Compilazione: make mette tutto in build/
+build/
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.dSYM/
+# Gli eseguibili senza estensione (Linux, macOS) creati fuori da build/
+# vanno aggiunti qui per nome
+
+# Documentazione generata da Doxygen: si rigenera con make doc
+doc/
+
+# File degli IDE e degli editor
+.vscode/
+.idea/
+.vs/
+cmake-build-*/
+*.cbp
+*.layout
+*.depend
+*.sln
+*.vcxproj*
+*.swp
+*~
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# La relazione in PDF va sempre nel repository, anche se una regola
+# esclude i PDF
+!relazione_*.pdf
